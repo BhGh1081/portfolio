@@ -61,16 +61,21 @@
         "headding": "My Skils",
         "1": {
             "title": "Core Front-End",
-            "item1": "JavaScript, Next.js, React, TypeScript",
-            "item2": "HTML, CSS, Tailwind, Responsive Design, REST API"
+            "item1": "HTML, CSS, JavaScript, Next.js, React, TypeScript",
+            "item2": "Tailwind, Responsive Design, REST API"
         },
         "2": {
-            "title": "UI/UX & Design",
-            "item": "Figma, UX/UI, Wireframing, Prototyping"
+            "title": "State Management & APIs",
+            "item1": "Redux Toolkit, Context API, React Query (TanStack Query)", 
+            "item2": "REST API, GraphQL(Basic), Swagger, Postman"
         },
         "3": {
-            "title": "Tools",
-            "item": "Git, Postman, WordPress, Adobe Photoshop, Adobe Illustrator, Adobe Premiere"
+            "title": "Tools & Workflow",
+            "item1": "Git, WordPress, Adobe Photoshop, Adobe Illustrator, Adobe Premiere"
+        },
+        "4": {
+            "title": "Other",
+            "item1": "Basic SEO, MySQL(Basic)"
         }
     },
     "projects": {
