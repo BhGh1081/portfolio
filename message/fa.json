@@ -58,20 +58,35 @@
         }
     },
     "skills": {
-        "headding": "مهارت ها",
-        "1": {
-            "title": "فرانت اند",
-            "item1": "JavaScript, Next.js, React, TypeScript",
-            "item2": "HTML, CSS, Tailwind, Responsive Design, REST API"
+        "heading": "مهارت ها",
+        "cases":[
+        {
+            "id": "1",
+            "title": "Core Front-End",
+            "items": [
+            "HTML, CSS, JavaScript, Next.js, React, TypeScript",
+            "Tailwind, Responsive Design, REST API"
+            ]
         },
-        "2": {
-            "title": "UI/UX و طراحی",
-            "item": "Figma, UX/UI, Wireframing, Prototyping"
+        {
+            "id": "2",
+            "title": "State Management & APIs",
+            "items":[
+            "Redux Toolkit, Context API, React Query (TanStack Query)", 
+            "REST API, GraphQL(Basic), Swagger, Postman"
+            ]
         },
-        "3": {
-            "title": "ابزار",
-            "item": "Git, Postman, WordPress, Adobe Photoshop, Adobe Illustrator, Adobe Premiere"
+        {
+            "id": "3",
+            "title": "Tools & Workflow",
+            "items":["Git, WordPress, Adobe Photoshop, Adobe Illustrator, Adobe Premiere"]
+        },
+        {
+            "id": "4",
+            "title": "Other",
+            "items": ["Basic SEO, MySQL(Basic)"]
         }
+    ]
     },
     "projects": {
         "headding": "پروژه ها"
